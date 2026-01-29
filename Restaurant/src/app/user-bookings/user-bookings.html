@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Bookings</title>
+</head>
+<body>
+
+  <app-header [userName]="currentUser ? currentUser.name + ' ' + currentUser.lastName : ''"></app-header>
+
+  <div class="layout">
+    <app-nav [menuItems]="[{label: 'Home', route: '/'}, {label: 'My Bookings', route: '/user/bookings/1'}]" [activeItem]="'My Bookings'"></app-nav>
+
+    <div class="container">
+      <div class="booking-actions">
+        <button class="add-booking-btn" routerLink="/user/add-booking">+ Add Booking</button>
+      </div>
+
+      <div class="booking-list">
+        @if (pagedBookings.length === 0) {
+          <div class="no-bookings">You have no bookings yet</div>
+        } @else {
+          @for (booking of pagedBookings; track booking.id) {
+            <div class="booking-item">
+              <h3 class="booking-title">Table {{ booking.tableId }}</h3>
+              <p class="booking-date"><strong>Date:</strong> {{ booking.bookingDate | date:'MMM d, yyyy' }}</p>
+              <p class="booking-status"><strong>Status:</strong> {{ booking.status }}</p>
+              <button class="cancel-btn" (click)="confirmCancel(booking)" [disabled]="booking.status === 'Cancelled' || booking.status === 'Past'">Cancel Booking</button>
+            </div>
+          }
+        }
+      </div>
+
+      @if (pagedBookings.length > 0) {
+        <div class="pagination">
+          <button (click)="previousPage()" [disabled]="currentPage === 1">&lt; Prev</button>
+          <span>{{ currentPage }} / {{ totalPages }}</span>
+          <button (click)="nextPage()" [disabled]="currentPage === totalPages">Next &gt;</button>
+        </div>
+      }
+
+      <app-footer position="auto"></app-footer>
+    </div>
+  </div>
+
+</body>
+</html>

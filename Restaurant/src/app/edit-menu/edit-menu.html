@@ -1,0 +1,119 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Edit Menu</title> 
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"> 
+  <link rel="stylesheet" href="edit-menu.css">
+</head>
+
+<body> 
+  <div class="container">
+    <div class="menu">
+      <div class="header">
+        <span class="material-icons logo-icon">edit</span>
+        <h1>Edit Menu Item</h1>
+      </div>
+
+      <form [formGroup]="menuForm" (ngSubmit)="onSubmit()">
+        <div class="form-row">
+          <div class="form-item">
+            <label for="menuName">Menu Name</label>
+            <input type="text" id="menuName" formControlName="name">
+            @if (name.touched && name.errors) {
+              <div class="error">
+                @if (name.errors['required']) {
+                  Menu Name is required.
+                } @else if (name.errors['minlength']) {
+                  Menu Name must be at least 3 characters long.
+                } @else if (name.errors['maxlength']) {
+                  Menu Name cannot exceed 15 characters.
+                }
+              </div>
+            }
+          </div>
+
+          <div class="form-item">
+            <label for="menuType">Type</label>
+            <select id="menuType" formControlName="type">
+              <option value="">Select type</option>
+              <option value="Food">Food</option>
+              <option value="Drink">Drink</option>
+            </select>
+            @if (type.touched && type.errors) {
+              <div class="error">
+                @if (type.errors['required']) {
+                  Type is required.
+                }
+              </div>
+            }
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-item">
+            <label for="menuSummary">Summary</label>
+            <input type="text" id="menuSummary" formControlName="summary">
+            @if (summary.touched && summary.errors) {
+              <div class="error">
+                @if (summary.errors['required']) {
+                  Summary is required.
+                } @else if (summary.errors['minlength']) {
+                  Summary must be at least 5 characters long.
+                } @else if (summary.errors['maxlength']) {
+                  Summary cannot exceed 100 characters.
+                }
+              </div>
+            }
+          </div>
+        </div>
+
+        <div class="form-row">
+  <div class="form-item">
+    <label for="menuDescription">Detailed Description</label>
+    <ckeditor [editor]="Editor" formControlName="description"></ckeditor>
+    @if (description.touched && description.errors) {
+      <div class="error">
+        @if (description.errors['required']) {
+          Description is required.
+        } @else if (description.errors['minlength']) {
+          Description must be at least 10 characters long.
+        } @else if (description.errors['maxlength']) {
+          Description cannot exceed 200 characters.
+        }
+      </div>
+    }
+  </div>
+</div>
+
+
+        <div class="form-row">
+          <div class="form-item">
+            <label for="menuPrice">Price ($)</label>
+            <input type="number" id="menuPrice" formControlName="price">
+            @if (price.touched && price.errors) {
+              <div class="error">
+                @if (price.errors['required']) {
+                  Price is required.
+                } @else if (price.errors['min']) {
+                  Price must be greater than 0.
+                } @else if (price.errors['max']) {
+                  Price cannot exceed 999.
+                }
+              </div>
+            }
+          </div>
+        </div>
+
+        <button type="submit" [disabled]="menuForm.invalid">Save Changes</button>
+      </form>
+
+      <div class="form-footer">
+        <a class="back-to-menus" routerLink="/admin/menus/1">← Back to Menus</a>
+      </div>
+    </div>
+  </div>
+  <app-footer></app-footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Menus</title>
+</head>
+
+<body>
+
+  <app-header [userName]="currentUser ? currentUser.name + ' ' + currentUser.lastName : ''"></app-header>
+
+  <div class="layout">
+    <app-nav [menuItems]="[{label: 'Home', route: '/'}, {label: 'Table Management', route: '/'}, {label: 'Menu management', route: '/admin/menus/1'}]" [activeItem]="'Menu management'"></app-nav>
+
+    <div class = "container">
+      <div class="menu-actions">
+        <button class="add-menu-btn" routerLink="/admin/add-menu">+ Add Menu</button>
+      </div>
+
+      <div class="menu-list">
+        @if (pagedItems.length === 0) {
+          <div class="no-menus">Sorry, there are no menus</div>
+        } @else {
+          @for (item of pagedItems; track item.id) {
+            <div class="menu-item">
+              <h3 class="menu-name">{{ item.name }}</h3>
+              <p class="menu-type"><strong>Type:</strong> {{ item.type }}</p>
+              <p class="menu-summary"><strong>Summary:</strong> {{ item.summary }}</p>
+              <p class="menu-description"><strong>Description:</strong> <span [innerHTML]="item.description"></span></p>
+              <p class="menu-price"><strong>Price:</strong> ${{ item.price }}</p>
+              <button class="edit-btn" (click)="editItem(item.id)">Edit Menu</button>
+              <button class="delete-btn" (click)="confirmDelete(item)">Delete Menu </button>
+            </div>
+          }
+        }
+      </div>
+
+      @if (pagedItems.length > 0) {
+        <div class="pagination">
+          <button (click)="previousPage()" [disabled]="currentPage === 1">&lt; Prev</button>
+          <span>{{ currentPage }} / {{ totalPages }}</span>
+          <button (click)="nextPage()" [disabled]="currentPage === totalPages">Next &gt;</button>
+        </div>
+      } 
+      <app-footer position="auto"></app-footer>
+
+    </div>
+  </div>
+    </body>
+</html>

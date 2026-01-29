@@ -1,0 +1,7 @@
+<aside class="sidebar">
+  <nav>
+    @for (item of menuItems; track item.label) {
+      <button class="nav-btn" [class.active]="item.label === activeItem" [routerLink]="item.route">{{ item.label }}</button>
+    }
+  </nav>
+</aside>

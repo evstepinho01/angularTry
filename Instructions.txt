@@ -1,0 +1,9 @@
+how to run the project:
+
+npm install
+
+ng serve
+
+npx json-server --watch src/app/database/db.json --port 3000
+
+thats it. 

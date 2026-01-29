@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Add Booking</title> 
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"> 
+  <link rel="stylesheet" href="add-booking.css">
+</head>
+
+<body> 
+  <div class="container">
+    <div class="booking">
+      <div class="header">
+        <span class="material-icons logo-icon">table_restaurant</span>
+        <h1>Add New Booking</h1>
+      </div>
+
+      <form [formGroup]="bookingForm" (ngSubmit)="onSubmit()">
+        <div class="form-row">
+
+          <div class="form-item">
+            <label for="bookingDate">Booking Date</label>
+            <input type="date"
+                   id="bookingDate"
+                   formControlName="bookingDate"
+                   [attr.min]="minDate"
+                   (change)="onDateChange()" />
+            @if (bookingDate.touched && bookingDate.errors) {
+              <div class="error">
+                @if (bookingDate.errors['required']) {
+                  Booking Date is required.
+                }
+              </div>
+            }
+          </div>
+
+          <div class="form-item">
+            <label for="tableId">Table</label>
+            <select id="tableId" formControlName="tableId">
+              <option value="">Select a table</option>
+              @for (table of tables; track table.id) {
+                <option [value]="table.id">
+                  {{ table.id }}
+                </option>
+              }
+            </select>
+            @if (tableId.touched && tableId.errors) {
+              <div class="error">
+                @if (tableId.errors['required']) {
+                  Table is required.
+                }
+              </div>
+            }
+          </div>
+        </div>
+
+        <button type="submit" [disabled]="bookingForm.invalid">Add Booking</button>
+      </form>
+
+      <div class="form-footer">
+        <a class="back-to-bookings" routerLink="/user/bookings/1">← Back to Bookings</a>
+      </div>
+    </div>
+  </div>
+  <app-footer></app-footer>
+</body>
+</html>

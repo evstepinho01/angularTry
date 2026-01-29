@@ -1,0 +1,32 @@
+.footer {
+  width: 100%;
+  min-height: 80px;              
+  background: #fff;
+  border-top: 3px solid #d35400; 
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0px 0px 8px 8px;
+  margin-top: auto;
+}
+
+.footer-absolute {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin-top: 0 !important;
+  z-index: 10;
+}
+
+.footer-content p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.footer-content p span {
+  color: #d35400;
+}

@@ -1,0 +1,137 @@
+{
+  "accounts": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "lastName": "Johnson",
+      "phoneNumber": "+995555111222",
+      "email": "alice.johnson@example.com",
+      "password": "alice123",
+      "isadmin": true
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "lastName": "Smith",
+      "phoneNumber": "+995555333444",
+      "email": "bob.smith@example.com",
+      "password": "bob456",
+      "isadmin": false
+    },
+    {
+      "id": "3",
+      "name": "Charlie",
+      "lastName": "Brown",
+      "phoneNumber": "+995555555666",
+      "email": "charlie.brown@example.com",
+      "password": "charlie789",
+      "isadmin": true
+    },
+    {
+      "id": "350127a8-bc3b-456e-968c-c16805fb87ae",
+      "name": "tttt",
+      "lastName": "tttt",
+      "phoneNumber": "4444",
+      "email": "tttt@tttt.tttt",
+      "password": "tttttttt",
+      "isadmin": false
+    }
+  ],
+  "tables": [
+    {
+      "id": "T1",
+      "unavailableDates": []
+    },
+    {
+      "id": "T2",
+      "unavailableDates": []
+    },
+    {
+      "id": "T3",
+      "unavailableDates": []
+    },
+    {
+      "id": "T4",
+      "unavailableDates": []
+    },
+    {
+      "id": "T5",
+      "unavailableDates": []
+    }
+  ],
+  "bookings": [
+    {
+      "id": "7c342142-3674-4097-923d-7bd7469d170d",
+      "customerId": "350127a8-bc3b-456e-968c-c16805fb87ae",
+      "tableId": "T1",
+      "bookingDate": "2026-01-22",
+      "status": "Cancelled"
+    }
+  ],
+  "menus": [
+    {
+      "id": "ea9a9d4c-decb-42ee-83d7-d6308f16e700",
+      "type": "Food",
+      "name": "Spaghetti Carbonara",
+      "summary": "Pasta with pancetta and egg",
+      "description": "Classic Roman pasta dish with pancetta, egg yolk, parmesan, and black pepper.",
+      "price": 13.5
+    },
+    {
+      "id": "b917582c-6c1f-4fcc-a26f-3c1ef6a148cf",
+      "type": "Food",
+      "name": "Grilled Salmon",
+      "summary": "Salmon fillet with lemon butter",
+      "description": "Fresh Atlantic salmon grilled to perfection, served with lemon butter sauce and vegetables.",
+      "price": 18
+    },
+    {
+      "id": "a4b6b8a4-6a97-42f4-8001-71fc3059c006",
+      "type": "Food",
+      "name": "Chicken Alfredo",
+      "summary": "Creamy pasta with chicken",
+      "description": "Fettuccine pasta tossed in creamy Alfredo sauce with grilled chicken breast.",
+      "price": 14
+    },
+    {
+      "id": "178b08d3-71e6-4f33-bfe6-4c9b79862486",
+      "type": "Food",
+      "name": "Beef Burger",
+      "summary": "Juicy beef patty with fries",
+      "description": "Grilled beef patty with cheddar cheese, lettuce, tomato, onion, and fries.",
+      "price": 11
+    },
+    {
+      "id": "3f8c9405-5080-45b4-a7a5-d909864b8490",
+      "type": "Food",
+      "name": "Cheesecake",
+      "summary": "Creamy baked cheesecake",
+      "description": "Rich and creamy cheesecake with a graham cracker crust, topped with strawberry sauce.",
+      "price": 6.8
+    },
+    {
+      "id": "692924fd-4515-4bc0-bb1d-224fb0fd1c9f",
+      "type": "Drink",
+      "name": "Espresso",
+      "summary": "Strong Italian coffee",
+      "description": "Freshly brewed espresso shot with intense flavor and aroma.",
+      "price": 3
+    },
+    {
+      "id": "e6492501-2f77-4d14-8be0-5ae3c7046aa5",
+      "type": "Drink",
+      "name": "Fresh Lemonade",
+      "summary": "Refreshing citrus drink",
+      "description": "Homemade lemonade with fresh lemons, sugar, and mint leaves.",
+      "price": 4.5
+    },
+    {
+      "id": "6c1c3870-4a85-4780-8812-9c2ffb8a48cd",
+      "type": "Drink",
+      "name": "Red Wine",
+      "summary": "Glass of house red",
+      "description": "Smooth and full-bodied house red wine, served chilled or at room temperature.",
+      "price": 7
+    }
+  ]
+}

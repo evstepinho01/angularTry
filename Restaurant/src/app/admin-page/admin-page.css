@@ -1,0 +1,97 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ffecd2, #fcb69f); 
+    position: fixed;
+    margin-left: -0.49vw;
+    margin-top: -1vh;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+.header {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+z-index: 2;
+}
+
+.header .welcome {
+  font-size: 18px;
+  font-weight: 600;
+  color: #d35400;
+}
+
+.signout-btn {
+  background: #d35400;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signout-btn:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+.sidebar {
+  background: #fff;
+  width: 220px;
+  min-height: calc(100vh - 60px);
+  padding: 20px 10px;
+    box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  padding: 12px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(211, 84, 0, 0.1);
+  color: #d35400;
+}
+
+.nav-btn.active {
+  background: #d35400;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(211, 84, 0, 0.3);
+}
+
+
+.nav-btn.active:hover {
+  background: #e67e22;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(211, 84, 0, 0.3);
+}
+
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

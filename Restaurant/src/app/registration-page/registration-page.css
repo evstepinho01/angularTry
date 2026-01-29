@@ -1,0 +1,148 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: fixed;
+  margin-left: -0.49vw;
+  margin-top: -1vh;
+  padding: 0;
+  width: 100.1%;
+  height: 100%;
+}
+
+.logo-icon {
+  font-size: 40px;
+  color: #d35400;   
+  display: block;   
+  text-align: center; 
+  margin-bottom: -1.55vh;
+}
+
+.menu {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  margin-left: -30px;
+  animation: fadeIn 0.8s ease-in-out;
+  width: 100%;
+}
+
+ h1 {
+  text-align: center;
+  font-size: 26px;
+  color: #d35400; 
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.form-row .form-item {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.form-item {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-item label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-item input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-item input:focus {
+  border-color: #d35400;
+  box-shadow: 0 0 8px rgba(211, 84, 0, 0.3);
+  outline: none;
+}
+
+.error {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #e74c3c;
+  background: #fdecea;
+  padding: 6px 10px;
+  border-radius: 6px;
+  animation: shake 0.3s ease-in-out;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: #d35400;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+button[type="submit"]:disabled {
+  background: #ccc;
+  color: #667;
+  transform: none;
+  box-shadow: none;
+  opacity: 0.7; 
+  cursor: not-allowed;
+}
+
+.form-footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.form-footer p {
+  font-size: 14px;
+  color: #555;
+}
+
+.form-footer a {
+  color: #d35400;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.form-footer a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}

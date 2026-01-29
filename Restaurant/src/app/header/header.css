@@ -1,0 +1,32 @@
+.header {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.header .welcome {
+  font-size: 18px;
+  font-weight: 600;
+  color: #d35400;
+}
+
+.signout-btn {
+  background: #d35400;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signout-btn:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}

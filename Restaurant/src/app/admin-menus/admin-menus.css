@@ -1,0 +1,164 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f); 
+  position: fixed;
+  margin-left: -0.49vw;
+  margin-top: -1vh;
+  padding: 0;
+  width: 100%;
+  height: 100.1%;
+  flex-direction: column;
+}
+
+.layout {
+  display: flex;
+  height: calc(100vh - 60px); 
+  overflow: hidden;
+}
+
+.container {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-actions {
+  margin-bottom: 20px;
+}
+.add-menu-btn {
+  background: #d35400;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.add-menu-btn:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+.menu-list {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  padding: 20px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.menu-list div {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+.menu-list div:last-child {
+  border-bottom: none;
+}
+
+
+.menu-list div:hover:not(.no-menus) {
+  background: rgba(211, 84, 0, 0.05);
+  color: #d35400;
+}
+
+.edit-btn {
+  background: #d35400;      
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.edit-btn:hover {
+  background: #e67e22;        
+  transform: scale(1.05);
+}
+
+.delete-btn { 
+    background: #c0392b;
+    color: #fff; 
+    border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-left: 15px;
+} 
+
+.delete-btn:hover {
+     background: #e74c3c;
+      transform: scale(1.05); 
+    }
+
+.no-menus {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 20px;
+  min-height: 65vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+}
+.pagination button {
+  background: #d35400;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+.pagination button:hover:not(:disabled) {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+.pagination button:disabled {
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+.pagination span {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+
+
+
